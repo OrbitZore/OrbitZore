@@ -37,11 +37,11 @@
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 [Agent与编译器随想](https://z3475.work/reborn/2026/12/07/Agent%E4%B8%8E%E7%BC%96%E8%AF%91%E5%99%A8%E9%9A%8F%E6%83%B3/) — <sub>2026-12-07</sub>
 - 📝 [LLVM RISC-V 后端：从 IR 到 MIR 再到汇编](https://z3475.work/reborn/2026/09/13/LLVM-RISC-V%E5%90%8E%E7%AB%AF/) — <sub>2026-09-13</sub>
 - 📝 [LLVM IR 中端 Pass 的设计目标与运行原理](https://z3475.work/reborn/2026/09/13/LLVM-IR%E4%B8%AD%E7%AB%AFPass%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%8E%9F%E7%90%86/) — <sub>2026-09-12</sub>
 - 📝 [Agent原理介绍](https://z3475.work/reborn/2026/09/02/Agent%E5%8E%9F%E7%90%86%E4%BB%8B%E7%BB%8D/) — <sub>2026-09-02</sub>
-- 📝 [KV Cache 笔记](https://z3475.work/reborn/2026/08/30/KVCache%E7%AC%94%E8%AE%B0/) — <sub>2026-08-30</sub>
-- 📝 [从llama2到Qwen3.5-MoE，再到DeepSeek-V4-Flash——架构变迁笔记](https://z3475.work/reborn/2026/08/29/%E6%9E%B6%E6%9E%84%E5%8F%98%E8%BF%81%E7%AC%94%E8%AE%B0/) — <sub>2026-08-29</sub><!-- BLOG-POST-LIST:END -->
+- 📝 [KV Cache 笔记](https://z3475.work/reborn/2026/08/30/KVCache%E7%AC%94%E8%AE%B0/) — <sub>2026-08-30</sub><!-- BLOG-POST-LIST:END -->
 
 > ↻ Auto-refreshed every 6 hours by [blog-post-workflow](https://github.com/gautamkrishnar/blog-post-workflow) · [📜 RSS](https://z3475.work/rss2.xml)
 
